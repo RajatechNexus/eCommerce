@@ -1,0 +1,203 @@
+[
+  {
+    "id": 1,
+    "name": "Laptop",
+    "category": "Computers",
+    "brand": "ExampleBrand",
+    "price": 999.99,
+    "stock": 50,
+    "description": "Powerful laptop with a quad-core i5 processor, 8GB RAM, 256GB SSD, and a 14-inch FHD display.",
+    "image": "/laptop2.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Smartphone",
+    "category": "Mobiles",
+    "brand": "TechGadget",
+    "price": 499.99,
+    "stock": 100,
+    "image": "/smartphone1.jpg",
+    "description": "Feature-rich smartphone with a 6.2-inch screen, 12MP dual camera, 128GB storage, and a 4000mAh battery."
+  },
+  {
+    "id": 3,
+    "name": "Wireless Headphones",
+    "category": "Audio",
+    "brand": "SoundBeats",
+    "price": 149.99,
+    "stock": 30,
+    "image": "/headphone3.jpg",
+    "description": "High-quality wireless headphones with over-ear design, 20 hours of battery life, and a sleek black color."
+  },
+  {
+    "id": 4,
+    "name": "Watches",
+    "category": "Wearables",
+    "brand": "FitTech",
+    "price": 199.99,
+    "stock": 20,
+    "image": "/watch.jpg",
+    "description": "Smartwatch with a 1.3-inch AMOLED display, water-resistant design, fitness tracking features, and a stylish silver color."
+  },
+  {
+    "id": 5,
+    "name": "Speakers",
+    "category": "Audio",
+    "brand": "SoundBeats",
+    "price": 149.99,
+    "stock": 30,
+    "image": "/speaker.jpg",
+    "description": "High-quality wireless headphones with over-ear design, 20 hours of battery life, and a sleek black color."
+  },
+  {
+    "id": 6,
+    "name": "Television",
+    "category": "Video",
+    "brand": "Samsung",
+    "price": 199.99,
+    "stock": 20,
+    "image": "/television.jpg",
+    "description": "Smartwatch with a 1.3-inch AMOLED display, water-resistant design, fitness tracking features, and a stylish silver color."
+  },
+  {
+    "id": 7,
+    "name": "Television UltraPro",
+    "category": "Video",
+    "brand": "Sony",
+    "price": 199.99,
+    "stock": 30,
+    "image": "/television.jpg",
+    "description": "Smartwatch with a 1.3-inch AMOLED display, water-resistant design, fitness tracking features, and a stylish silver color."
+  },
+  {
+    "id": 8,
+    "name": "Wireless Earbuds",
+    "category": "Audio",
+    "brand": "SoundCore",
+    "price": 79.99,
+    "stock": 75,
+    "image": "/earbuds.png",
+    "description": "Compact wireless earbuds with Bluetooth connectivity, noise reduction, touch controls, and up to 24 hours of battery life."
+  },
+  {
+    "id": 9,
+    "name": "Wired Earphone",
+    "category": "Audio",
+    "brand": "JBL",
+    "price": 24.99,
+    "stock": 120,
+    "image": "/wired-earphone.png",
+    "description": "Comfortable wired earphones with clear stereo sound, built-in microphone, in-line controls, and a lightweight design."
+  },
+  {
+    "id": 10,
+    "name": "Apple Smartphone",
+    "category": "Mobiles",
+    "brand": "Apple",
+    "price": 899.99,
+    "stock": 40,
+    "image": "/apple-smartphone.png",
+    "description": "Premium Apple smartphone with a high-resolution display, advanced camera system, powerful processor, and long-lasting battery."
+  },
+  {
+    "id": 11,
+    "name": "Smartphone Cooler",
+    "category": "Mobile Accessories",
+    "brand": "CoolTech",
+    "price": 39.99,
+    "stock": 60,
+    "image": "/smartphone-cooler.png",
+    "description": "High-performance smartphone cooler designed to reduce device temperature during gaming and heavy usage."
+  },
+  {
+    "id": 12,
+    "name": "Ceiling Fan",
+    "category": "Home Appliances",
+    "brand": "Havells",
+    "price": 129.99,
+    "stock": 35,
+    "image": "/ceiling-fan.png",
+    "description": "Energy-efficient ceiling fan with powerful airflow, durable motor, low-noise operation, and a modern design."
+  },
+  {
+    "id": 13,
+    "name": "Mechanical Keyboard",
+    "category": "Computer Accessories",
+    "brand": "Redragon",
+    "price": 69.99,
+    "stock": 45,
+    "image": "/keyboard.png",
+    "description": "Mechanical gaming keyboard with responsive switches, RGB lighting, durable keycaps, and a comfortable ergonomic design."
+  },
+  {
+    "id": 14,
+    "name": "Wireless Mouse",
+    "category": "Computer Accessories",
+    "brand": "Logitech",
+    "price": 34.99,
+    "stock": 90,
+    "image": "/mouse.png",
+    "description": "Ergonomic wireless mouse with precise tracking, comfortable grip, reliable wireless connectivity, and long battery life."
+  },
+  {
+    "id": 15,
+    "name": "Power Bank",
+    "category": "Mobile Accessories",
+    "brand": "Mi",
+    "price": 49.99,
+    "stock": 80,
+    "image": "/power-bank.png",
+    "description": "Portable power bank with high-capacity battery, fast charging support, dual USB output, and compact travel-friendly design."
+  },
+
+  {
+    "id": 16,
+    "name": "Smart LED Bulb",
+    "category": "Lighting",
+    "brand": "Philips",
+    "price": 19.99,
+    "stock": 100,
+    "image": "/smart-led.png",
+    "description": "Smart LED bulb with adjustable brightness, multiple lighting modes, energy-efficient performance, and convenient smart control."
+  },
+  {
+    "id": 17,
+    "name": "Refrigerator",
+    "category": "Home Appliances",
+    "brand": "LG",
+    "price": 549.99,
+    "stock": 25,
+    "image": "/refrigerator.png",
+    "description": "Modern double-door refrigerator with spacious storage, energy-efficient cooling, multiple compartments, and advanced cooling technology."
+  },
+  {
+    "id": 18,
+    "name": "Gaming Controller",
+    "category": "Gaming",
+    "brand": "GameMax",
+    "price": 59.99,
+    "stock": 50,
+    "image": "/gaming-controller.png",
+    "description": "Ergonomic wireless gaming controller with responsive buttons, dual analog sticks, vibration feedback, and comfortable grip."
+  },
+  {
+    "id": 19,
+    "name": "Air Purifier",
+    "category": "Home Appliances",
+    "brand": "Coway",
+    "price": 179.99,
+    "stock": 30,
+    "image": "/air-purifier.png",
+    "description": "Advanced air purifier with multi-stage filtration, quiet operation, air quality monitoring, and efficient removal of airborne particles."
+  },
+  {
+    "id": 20,
+    "name": "Bluetooth Soundbar",
+    "category": "Audio",
+    "brand": "Sony",
+    "price": 229.99,
+    "stock": 35,
+    "image": "/soundbar.png",
+    "description": "Powerful Bluetooth soundbar with immersive audio, deep bass, wireless connectivity, and a sleek compact design for home entertainment."
+  }
+]

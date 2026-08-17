@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css"
+      integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+    <title>ecommerce website</title>
+    <link rel="stylesheet" href="./src/css/style.css" />
+    <link rel="stylesheet" href="./src/css/darkMode.css" />
+  </head>
+  <body>
+    <header class="section-navbar">
+      <section class="top_txt">
+        <div class="head container">
+          <div class="head_txt">
+            <p>Free shipping, 30-days return or refund guarantee</p>
+          </div>
+          <!-- Dark Mode Toggle Button & Sign In/Up Container -->
+          <div class="top_right_actions">
+            <button
+              id="theme-toggle"
+              class="theme-toggle-btn"
+              aria-label="Toggle Dark/Light Mode"
+            >
+              <i class="fa-solid fa-sun" id="theme-icon"></i>
+            </button>
+            <div class="sign_in_up">
+              <a href="#">SIGN IN</a>
+              <a href="#">SIGN UP</a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <div class="container">
+        <div class="navbar-brand">
+          <a href="index.html">
+            <img
+              src="/vishuStore.png"
+              alt="vishu ecommerce logo"
+              class="logo"
+              width="80%"
+              height="auto"
+            />
+          </a>
+        </div>
+
+        <!-- Navbar section start  -->
+
+        <nav class="navbar">
+          <ul>
+            <li class="nav-item">
+              <a href="/" class="nav-link">Home</a>
+            </li>
+            <li class="nav-item">
+              <a href="about.html" class="nav-link">About</a>
+            </li>
+            <li class="nav-item">
+              <a href="products.html" class="nav-link">Products</a>
+            </li>
+            <li class="nav-item">
+              <a href="contact.html" class="nav-link">Contacts</a>
+            </li>
+            <li class="nav-item">
+              <a
+                href="addToCart.html"
+                class="nav-link add-to-cart-button"
+                id="cartValue"
+              >
+                <i class="fa-solid fa-cart-arrow-down"><span>0</span> </i>
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- ========== End Navbar ========== -->
+
+    <!-- ========== Start About Section ========== -->
+    <!-- ========== Contact Section ========== -->
+
+    <section class="section-contact">
+      <div class="container">
+        <div class="contact-heading">
+          <h2 class="section-common--heading">Contact Us</h2>
+
+          <p class="section-common--subheading">
+            Get in touch with us. We are always here to help you.
+          </p>
+        </div>
+
+        <!-- Contact Wrapper -->
+
+        <div class="contact-wrapper">
+          <!-- ================= Form ================= -->
+
+          <div class="contact-content">
+            <form action="#">
+              <!-- Name & Email -->
+
+              <div class="form-row">
+                <div class="input-box">
+                  <label for="username">Full Name</label>
+
+                  <div class="input-field">
+                    <i class="fa-solid fa-user"></i>
+
+                    <input
+                      type="text"
+                      id="username"
+                      name="username"
+                      placeholder="Enter your full name"
+                      required
+                    />
+                  </div>
+                </div>
+
+                <div class="input-box">
+                  <label for="email">Email Address</label>
+
+                  <div class="input-field">
+                    <i class="fa-solid fa-envelope"></i>
+
+                    <input
+                      type="email"
+                      id="email"
+                      name="email"
+                      placeholder="example@gmail.com"
+                      required
+                    />
+                  </div>
+                </div>
+              </div>
+
+              <!-- Subject -->
+
+              <div class="input-box">
+                <label for="subject">Subject</label>
+
+                <div class="input-field">
+                  <i class="fa-solid fa-pen"></i>
+
+                  <input
+                    type="text"
+                    id="subject"
+                    name="subject"
+                    placeholder="Write subject"
+                    required
+                  />
+                </div>
+              </div>
+
+              <!-- Message -->
+
+              <div class="input-box">
+                <label for="message">Message</label>
+
+                <div class="textarea-field">
+                  <i class="fa-solid fa-comment"></i>
+
+                  <textarea
+                    id="message"
+                    name="message"
+                    rows="6"
+                    placeholder="Write your message..."
+                  ></textarea>
+                </div>
+              </div>
+
+              <!-- Button -->
+
+              <button type="submit" class="contact-btn">
+                <i class="fa-solid fa-paper-plane"></i>
+
+                Send Message
+              </button>
+            </form>
+          </div>
+
+          <!-- ================= Google Map ================= -->
+
+          <div class="contact-map">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3558.2842612093787!2d81.08242880000002!3d26.894472200000003!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39995f56f5393515%3A0x6c971deba9dc3625!2sGoel%20Institute%20Of%20Technology%20Management!5e0!3m2!1sen!2sin!4v1786023707902!5m2!1sen!2sin"
+              loading="lazy"
+              allowfullscreen
+              referrerpolicy="strict-origin-when-cross-origin"
+            >
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== Start footer Section ========== -->
+
+    <footer class="section-footer">
+      <script src="/footer.js"></script>
+    </footer>
+    <!-- Include the footer JavaScript file -->
+
+    <!-- ========== End footer Section ========== -->
+
+    <script type="module" src="./src/js/main.js"></script>
+
+    <!-- for Dark Mode JavaScript file  -->
+    <script type="module" src="./src/js/darkmode.js"></script>
+  </body>
+</html>

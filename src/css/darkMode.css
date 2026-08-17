@@ -1,0 +1,326 @@
+/* ====================================================
+   DARK/LIGHT MODE TOGGLE BUTTON & THEME STYLES
+==================================================== */
+
+/* Top Right Container Alignment */
+.top_right_actions {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+/* Yellow Theme Toggle Button Styles */
+.theme-toggle-btn {
+  background: transparent;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  padding: 4px 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition:
+    transform 0.3s ease,
+    background-color 0.3s ease;
+}
+
+/* Yellow FontAwesome Icon */
+.theme-toggle-btn i {
+  font-size: 1.3rem;
+  color: #ffcc00; /* Bright Yellow Color */
+  filter: drop-shadow(0 0 4px rgba(255, 204, 0, 0.6));
+  transition:
+    color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.theme-toggle-btn:hover {
+  transform: scale(1.15);
+}
+
+/* ====================================================
+   PROFESSIONAL DARK MODE OVERRIDES (FULL FIXED)
+==================================================== */
+
+/* 1. Global Body & Main Page Background */
+body.dark-mode,
+body.dark-mode main,
+body.dark-mode section,
+body.dark-mode header,
+body.dark-mode footer {
+  background-color: #121212 !important;
+  background-image: none !important;
+  color: #ffffff !important;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+/* 2. Hero Section Dark Mode Fix */
+body.dark-mode .section-hero,
+body.dark-mode .hero-section,
+body.dark-mode .hero,
+body.dark-mode #hero,
+body.dark-mode .hero-main,
+body.dark-mode .hero-container {
+  background-color: #121212 !important;
+  background: #121212 !important;
+  color: #ffffff !important;
+}
+
+body.dark-mode .section-hero h1,
+body.dark-mode .hero-section h1,
+body.dark-mode .hero h1,
+body.dark-mode .hero-heading,
+body.dark-mode .section-hero h2,
+body.dark-mode .hero-section h2,
+body.dark-mode .section-hero p,
+body.dark-mode .hero-section p,
+body.dark-mode .hero-para,
+body.dark-mode .hero p {
+  color: #ffffff !important;
+}
+
+/* 3. Navbar & Top Bar */
+body.dark-mode .section-navbar,
+body.dark-mode .top_txt,
+body.dark-mode header,
+body.dark-mode .navbar {
+  background-color: #1e1e1e !important;
+  border-bottom: 1px solid #2d2d2d !important;
+}
+
+body.dark-mode .nav-link,
+body.dark-mode .head_txt p,
+body.dark-mode .sign_in_up a {
+  color: #ffffff !important;
+}
+
+/* ====================================================
+   4. PRODUCT CARDS & BOXES (SOLID DARK FIX)
+==================================================== */
+body.dark-mode .cards,
+body.dark-mode .card,
+body.dark-mode .product-card,
+body.dark-mode .product-box,
+body.dark-mode .product,
+body.dark-mode .div-extra,
+body.dark-mode .div-policy {
+  background-color: #1e1e1e !important;
+  background: #1e1e1e !important; /* Forces dark background on card box */
+  border: 1px solid #333333 !important;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6) !important;
+}
+
+/* --- SECTION COMMON HEADING (NEON BLUE WITH GLOW DEFAULT) --- */
+body.dark-mode .section-common-heading,
+body.dark-mode .section-common--heading {
+  color: #00f3ff !important; /* Electric Neon Blue */
+  text-shadow: 0 0 10px rgba(0, 243, 255, 0.6) !important; /* Neon Glow Effect */
+}
+
+/* --- "CHECKOUT VISHUSTORE AT ONCE" TEXT (NORMAL WHITE -> NEON BLUE ON HOVER) --- */
+body.dark-mode .section-common-subheading,
+body.dark-mode .product-section .section-common-subheading,
+body.dark-mode .product-subheading,
+body.dark-mode .checkout-text {
+  color: #ffffff !important; /* Default White color before hover */
+  text-shadow: none !important;
+  transition: all 0.3s ease !important;
+}
+
+body.dark-mode .section-common-subheading:hover,
+body.dark-mode .product-section .section-common-subheading:hover,
+body.dark-mode .product-subheading:hover,
+body.dark-mode .checkout-text:hover {
+  color: #00f3ff !important; /* Electric Neon Blue on Hover */
+  text-shadow: 0 0 10px rgba(0, 243, 255, 0.6) !important; /* Neon Glow Effect */
+  cursor: pointer;
+}
+
+/* Product Card Name */
+body.dark-mode .productName,
+body.dark-mode .product-title {
+  color: #ffffff !important;
+  font-weight: 600;
+}
+
+/* Product Card Description (PURE WHITE FIX) */
+body.dark-mode .productDescription,
+body.dark-mode .product-desc,
+body.dark-mode .productDescription * {
+  color: #111 !important;
+}
+
+/* Quantity Text */
+body.dark-mode .productQuantity,
+body.dark-mode .product-quantity,
+body.dark-mode .quantity {
+  color: #111 !important;
+}
+
+/* Selling Price (Cyan Blue) */
+body.dark-mode .productPrice,
+body.dark-mode .price {
+  color: #38bdf8 !important;
+  font-weight: 700;
+}
+
+/* Cut / Original Price (RED) */
+body.dark-mode .productActualPrice,
+body.dark-mode .actualPrice,
+body.dark-mode .old-price,
+body.dark-mode del,
+body.dark-mode s {
+  color: #ef4444 !important; /* Bright Red */
+  text-decoration: line-through;
+}
+
+/* Product Stock */
+body.dark-mode .productStock,
+body.dark-mode .product-stock,
+body.dark-mode .stock {
+  color: #4ade80 !important; /* Green */
+  font-weight: 500;
+}
+
+/* Product Rating Stars (YELLOW) */
+body.dark-mode .productRating,
+body.dark-mode .rating,
+body.dark-mode .star-rating,
+body.dark-mode .fa-star,
+body.dark-mode .rating-icon,
+body.dark-mode .ion-md-star {
+  color: #facc15 !important; /* Bright Yellow */
+}
+
+/* ====================================================
+   5. WHY CHOOSE US SECTION (WHITE TEXT & VIBRANT BLUE FIX)
+==================================================== */
+body.dark-mode .why-choose--div,
+body.dark-mode .why-choose-us,
+body.dark-mode #why-choose-us,
+body.dark-mode .why-choose {
+  background-color: #1e1e1e !important;
+  background: #1e1e1e !important;
+  border: 1px solid #333333 !important;
+}
+
+/* Medium Black Text replacement with Pure White */
+body.dark-mode .why-choose--div p,
+body.dark-mode .why-choose--div span,
+body.dark-mode .why-choose--div h1,
+body.dark-mode .why-choose--div h2,
+body.dark-mode .why-choose--div h3,
+body.dark-mode .why-choose--div h4,
+body.dark-mode .why-choose--div div,
+body.dark-mode .why-choose--div li,
+body.dark-mode .why-choose-us * {
+  color: #ffffff !important; /* Black/Dark Gray text converted to White */
+}
+
+/* Highlighting Blue Elements & Icons in Why Choose Us */
+body.dark-mode .why-choose--div i,
+body.dark-mode .why-choose--div svg,
+body.dark-mode .why-choose--div .icon,
+body.dark-mode .why-choose--div .common-subheading,
+body.dark-mode .why-choose--div .highlight,
+body.dark-mode .why-choose--div a,
+body.dark-mode .why-choose--div .blue-text {
+  color: #38bdf8 !important; /* Vibrant Electric Blue */
+  fill: #38bdf8 !important; /* If SVG icons are used */
+}
+
+/* ====================================================
+   6. GLOBAL TEXT & BUTTONS OVERRIDES
+==================================================== */
+/* Replaces any remaining medium black text across the page */
+body.dark-mode p,
+body.dark-mode span,
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode h4,
+body.dark-mode h5,
+body.dark-mode h6,
+body.dark-mode li,
+body.dark-mode label {
+  color: #fff !important;
+}
+
+body.dark-mode button,
+body.dark-mode .btn,
+body.dark-mode input,
+body.dark-mode select,
+body.dark-mode textarea {
+  background-color: #2a2a2a !important;
+  color: #ffffff !important;
+  border: 1px solid #3d3d3d !important;
+}
+
+/* 7. Footer */
+body.dark-mode .section-footer,
+body.dark-mode footer {
+  background-color: #0a0a0a !important;
+  color: #ffffff !important;
+  border-top: 1px solid #222222 !important;
+}
+
+body.dark-mode .section-footer a,
+body.dark-mode footer a {
+  color: #cbd5e1 !important;
+}
+
+/* ====================================================
+   8. CART TOTAL SECTION OVERRIDES (HIGH PRIORITY FIX)
+==================================================== */
+
+/* Dark Mode Card Box Background */
+body.dark-mode .productCartTotalElem,
+body.dark-mode .productCartTotalElement,
+body.dark-mode section.productCartTotalElem,
+body.dark-mode div.productCartTotalElement {
+  background-color: #1e1e1e !important;
+  background: #1e1e1e !important;
+  border: 1px solid #333333 !important;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6) !important;
+}
+
+/* Text Labels ("Seleted Offer Summery", "Sub Total:", "Tax:", "Fianl Total:") */
+body.dark-mode .productCartTotalElem p,
+body.dark-mode .productCartTotalElement p,
+body.dark-mode .productOrderTotal p,
+body.dark-mode .productOrderTotal div p {
+  color: #ffffff !important; /* High contrast White */
+}
+
+/* Horizontal Divider lines */
+body.dark-mode .productCartTotalElement hr,
+body.dark-mode .productOrderTotal hr {
+  border-color: #333333 !important;
+}
+
+/* Sub Total & Tax Amount Values (Cyan Blue) */
+body.dark-mode .productCartTotalElem .productSubTotal,
+body.dark-mode .productCartTotalElement .productSubTotal,
+body.dark-mode .productOrderTotal .productSubTotal,
+body.dark-mode .productOrderTotal div p.productSubTotal,
+body.dark-mode .productCartTotalElem .productTax,
+body.dark-mode .productCartTotalElement .productTax,
+body.dark-mode .productOrderTotal .productTax,
+body.dark-mode .productOrderTotal div p.productTax {
+  color: #38bdf8 !important; /* Bright Cyan Blue Accent */
+  font-weight: 700 !important;
+}
+
+/* Final Total Amount Value (Vibrant Neon Green - Highest Specificity Override) */
+body.dark-mode .productCartTotalElem .productFinalTotal,
+body.dark-mode .productCartTotalElement .productFinalTotal,
+body.dark-mode .productOrderTotal .productFinalTotal,
+body.dark-mode .productOrderTotal div p.productFinalTotal,
+body.dark-mode p.productFinalTotal,
+body.dark-mode .productFinalTotal {
+  color: #22c55e !important; /* Bright Neon Green */
+  font-weight: 700 !important;
+}
