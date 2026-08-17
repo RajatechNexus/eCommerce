@@ -13,7 +13,7 @@ export default defineConfig({
         products: resolve(__dirname, "products.html"),
 
         // Specific JS files jo src/js me hain
-        darkModeJs: resolve(__dirname, "src/js/darkMode.js"),
+        darkModeJs: resolve(__dirname, "src/js/darkmode.js"),
         mainJs: resolve(__dirname, "src/js/main.js"),
 
         // Specific CSS files jo src/css me hain
